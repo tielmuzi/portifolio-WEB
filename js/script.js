@@ -169,14 +169,14 @@ const projectDetails = {
         `
     },
     'snake': {
-        title: 'Snake Game MZ92',
+        title: 'Snake Game MZ92 2.0',
         content: `
-            <p><strong>Descrição completa:</strong> Jogo da cobrinha moderno e responsivo com múltiplos modos visuais, sistema de níveis progressivos e controles adaptativos para todas as plataformas.</p>
+            <p><strong>Descrição completa:</strong> Jogo da cobrinha moderno e responsivo com múltiplos modos visuais, 3 modo de jogo (Clássico, Sobrevivência e Contra o Tempo) e sistema de níveis progressivos.</p>
             
             <h4 class="font-semibold text-slate-900 dark:text-white mt-4 mb-2">Recursos:</h4>
             <ul class="list-disc list-inside space-y-1">
                 <li>3 modos visuais: Light, Dark e Neon com músicas temáticas</li>
-                <li>Controles múltiplos: teclado (setas/WASD), mouse e touch (swipe)</li>
+                <li>Controle pelo teclado (setas/WASD)</li>
                 <li>Sistema inteligente que previne movimentos reversos acidentais</li>
                 <li>Sistema de níveis com velocidade progressiva</li>
                 <li>Estatísticas persistentes no localStorage</li>
@@ -186,15 +186,17 @@ const projectDetails = {
 
             <h4 class="font-semibold text-slate-900 dark:text-white mt-4 mb-2">Tecnologias:</h4>
             <ul class="list-disc list-inside space-y-1">
-                <li>HTML5 Canvas para renderização</li>
-                <li>JavaScript ES6+</li>
-                <li>Tailwind CSS para UI</li>
+                <li>HTML5 e Canvas 2D para renderização</li>
+                <li>JavaScript ES Modules (ES6+)</li>
+                <li>CSS3</li>
+                <li>Vite para desenvolvimento, build e pré-visualização</li>
+                <li>Vitest para testes automatizados</li>
                 <li>Web Audio API para som</li>
-                <li>LocalStorage API para persistência</li>
+                <li>LocalStorage para configurações e estatísticas locai</li>
             </ul>
 
             <div class="mt-6 flex gap-3">
-                <a href="https://github.com/tielmuzi/snakemz92" target="_blank" class="flex-1 flex items-center justify-center gap-2 px-4 py-2 bg-slate-900 dark:bg-white text-white dark:text-slate-900 rounded-lg text-sm font-medium">
+                <a href="https://github.com/tielmuzi/snakeMZ92-2.0" target="_blank" class="flex-1 flex items-center justify-center gap-2 px-4 py-2 bg-slate-900 dark:bg-white text-white dark:text-slate-900 rounded-lg text-sm font-medium">
                     <i data-lucide="github" class="w-4 h-4"></i>
                     Ver Código
                 </a>
